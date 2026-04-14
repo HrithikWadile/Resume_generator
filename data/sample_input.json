@@ -1,0 +1,93 @@
+{
+  "name": "HRITHIK WADILE",
+  "location": "Mannheim / Heidelberg, Germany",
+  "phone": "+49-17667007328",
+  "email": "hrithikwadile@gmail.com",
+  "github": "github.com/HrithikWadile",
+  "linkedin": "linkedin.com/in/hrithik-wadile-49541a212",
+  "summary": "MSc Data Science & AI student in Germany with experience in full-stack development and AI systems. Built TenderFlow, an AI agent that automates tender drafting using RAG and multi-agent pipelines, reducing manual effort from weeks to hours.Seeking for Working Student roles in Germany",
+  "skills": {
+    "Languages": ["English (Fluent)", "German (A1 – actively improving to A2)"],
+    "AI/ML": ["RAG", "LangChain", "LangGraph", "Scikit-learn", "OpenCV"],
+    "Backend": ["FastAPI", "Node.js", "Flask", "REST APIs"],
+    "Data": ["SQL", "PostgreSQL", "Pandas", "Power BI"],
+    "Frontend": ["React", "React Native", "Vite"],
+    "DevOps": ["Docker", "Git", "GitHub Actions", "Cloud Run", "Cloudflare"]
+  },
+  "experience": [
+    {
+      "company": "PausePay",
+      "role": "Co-Founder & Developer (Fintech Product)",
+      "start": "Dec 2025",
+      "end": "Present",
+      "location": "Mumbai, India",
+      "bullets": [
+        "Built end-to-end expense tracking platform with intelligent categorisation and real-time analytics, improving user expense tracking efficiency by 40%.",
+        "Designed UPI-based transaction system with QR integration and spending insights.",
+        "Developed scalable mobile architecture using React Native and Expo."
+      ]
+    },
+    {
+      "company": "Biomedical & International Research (BIR)",
+      "role": "Full Stack Developer",
+      "start": "Dec 2024",
+      "end": "March 2026",
+      "location": "Remote | birresearch.com",
+      "bullets": [
+        "Built and deployed production-grade platform used for global research collaboration.",
+        "Designed secure backend with Firestore-based global content persistence and server-side API proxying.",
+        "Automated CI/CD pipelines via GitHub Actions; deployed on Google Cloud Run with Cloudflare edge delivery."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "TenderFlow — AI Tender Automation Agent",
+      "technologies": "FastAPI, LangGraph, RAG, PostgreSQL, pgvector, Python, Q-Hack Mannheim 2026",
+      "start": "2026 (Q-Hack Mannheim)",
+      "end": "",
+      "location": "Mannheim",
+      "bullets": [
+        "Developed AI agent system to automate tender proposal generation using RAG and LangGraph.",
+        "Enabled faster proposal generation for consulting workflows, reducing manual effort significantly.",
+        "Reduced drafting time from 2-3 weeks to less than 1 hour (prototype).",
+        "Designed multi-agent workflow: Analyse, Retrieve, Draft, Review, with HITL checkpointing.",
+        "Implemented vector-based semantic retrieval (pgvector) for context-aware generation."
+      ]
+    },
+    {
+      "name": "Smart Attendance System — Face Recognition",
+      "technologies": "Python, OpenCV",
+      "bullets": [
+        "Developed a real-time face recognition system for automated attendance tracking.",
+        "Improved recognition accuracy across varying lighting conditions using OpenCV."
+      ]
+    },
+    {
+      "name": "Bird Species Identification — Image + Audio CNN",
+      "technologies": "Python, Deep Learning, CNN",
+      "bullets": [
+        "Developed CNN-based classifier using image and audio inputs; research published in international journal after model optimisation."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "SRH University",
+      "degree": "MSc Data Science & AI",
+      "location": "Heidelberg, DE",
+      "start": "Summer 2026",
+      "end": "2028",
+      "details": "Relevant Coursework: Data Engineering, Machine Learning, Distributed Systems"
+    },
+    {
+      "institution": "Mumbai University",
+      "degree": "B.E. Computer Engineering",
+      "location": "Mumbai, India",
+      "start": "2019",
+      "end": "2023",
+      "details": "Graduated with Distinction | CGPA: 8.36"
+    }
+  ],
+  "certifications": []
+}
